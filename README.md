@@ -4,7 +4,7 @@ Hi, I’m **Subhojit Ghosal** — welcome to my corner of the internet.
 
 I’m endlessly fascinated by the **human mind**. Every person carries a world within them — shaped by experiences, beliefs, and silent thoughts no one else hears. Trying to have a fixed idea of someone feels almost funny, because we’re all constantly evolving. 🌱
 
-I’m passionate about **trading**, **mathematics**, and **computer science**.  
+I’m passionate about **quant**, **mathematics**, and **computer science**.  
 I love writing code, solving problems that stretch my brain, and having long conversations about puzzles and ideas. That’s my playground. 🧠💻
 
 But beyond equations and algorithms, what truly brings me joy is **people** —  
