@@ -97,5 +97,5 @@ You may still choose a partner—but not out of fear or emptiness. You choose th
 
 That is my ultimate solution to finding love.
 
-I found my love.  
+I found my.  
 **What about you?**
